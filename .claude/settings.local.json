@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile scripts/parse_story.py scripts/run_llm_eval.py)",
+      "PowerShell($env:PYTHONUTF8 = \"1\"; python C:\\\\SDLC-Skills\\\\scripts\\\\parse_story.py \"C:\\\\Users\\\\QWRLL3249\\\\AppData\\\\Local\\\\Temp\\\\pipeline\\\\AT-2\\\\story_raw.json\")",
+      "Bash(bash *)",
+      "PowerShell(Start-Process -FilePath $venvPython -ArgumentList \"-m\", \"uvicorn\", \"main:app\", \"--host\", \"0.0.0.0\", \"--port\", \"8000\" -WorkingDirectory $repoDir -WindowStyle Hidden)",
+      "PowerShell($venvPython = \"C:\\\\Users\\\\QWRLL3249\\\\AppData\\\\Local\\\\Temp\\\\pipeline\\\\AT-2\\\\venv\\\\Scripts\\\\python.exe\")",
+      "PowerShell($repoDir = \"C:\\\\Users\\\\QWRLL3249\\\\AppData\\\\Local\\\\Temp\\\\pipeline\\\\AT-2\\\\repo\")",
+      "PowerShell(bash C:/SDLC-Skills/scripts/run_gates.sh \"C:\\\\Users\\\\QWRLL3249\\\\AppData\\\\Local\\\\Temp\\\\pipeline\\\\AT-2\\\\repo\" 2>&1; echo \"EXIT_CODE:$LASTEXITCODE\")",
+      "Bash(echo \"EXIT_CODE:$?\")",
+      "mcp__claude_ai_Atlassian__getTransitionsForJiraIssue",
+      "mcp__claude_ai_Atlassian__transitionJiraIssue",
+      "mcp__claude_ai_Atlassian__addCommentToJiraIssue",
+      "WebSearch",
+      "mcp__claude_ai_Atlassian__fetch",
+      "Read(//c//**)",
+      "Bash(ls /cygdrive/)",
+      "Bash(PYTHONIOENCODING=utf-8 python *)",
+      "Bash(echo \"Exit: $?\")",
+      "Bash(cmd //c echo %TEMP%)",
+      "Bash(echo \"Tmp path: $\\(cmd //c echo %TEMP% 2>/dev/null || echo 'unknown'\\)\")",
+      "Bash(cygpath -w /tmp)",
+      "Read(//cygdrive/**)",
+      "Bash(PYTHONIOENCODING=utf-8 python3 *)",
+      "Bash(mkdir -p /c/tmp/pipeline/AT-2)",
+      "Bash(cp /tmp/pipeline/AT-2/story_raw.json /c/tmp/pipeline/AT-2/)",
+      "Bash(echo '{ *)",
+      "Bash(echo \"Syntax check exit code: $?\")",
+      "Bash(git reset *)",
+      "Bash(grep -q \"__pycache__\" .gitignore)",
+      "Bash(echo \"__pycache__/\")",
+      "Bash(echo \"*.pyc\")",
+      "Bash(echo \"Commit exit: $?\")"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "github",
+    "aws"
+  ]
+}
